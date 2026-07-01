@@ -1,0 +1,55 @@
+
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+font-family:Arial,sans-serif;
+background:#08111f;
+color:white;
+scroll-behavior:smooth;
+}
+#particles{
+position:fixed;inset:0;
+background:
+radial-gradient(circle at 20% 20%,rgba(0,255,255,.15),transparent 20%),
+radial-gradient(circle at 80% 30%,rgba(140,0,255,.15),transparent 20%);
+z-index:-1;
+}
+nav{
+display:flex;justify-content:space-between;align-items:center;
+padding:20px 10%;
+background:rgba(0,0,0,.2);
+backdrop-filter:blur(10px);
+position:sticky;top:0;
+}
+.links a{color:white;text-decoration:none;margin-left:20px}
+.hero{
+height:90vh;display:flex;flex-direction:column;
+justify-content:center;align-items:center;text-align:center;
+padding:20px;
+}
+.hero h1{font-size:5rem;color:#38bdf8}
+.hero h2{margin:10px 0}
+.btn{
+margin-top:20px;padding:12px 24px;
+background:#38bdf8;color:#000;
+text-decoration:none;border-radius:10px;font-weight:bold;
+}
+section{padding:80px 10%}
+h2{text-align:center;margin-bottom:30px}
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+.card{
+background:#111c2e;
+padding:25px;border-radius:15px;
+transition:.3s;
+}
+.card:hover{transform:translateY(-8px)}
+.skills{
+display:flex;flex-wrap:wrap;gap:12px;justify-content:center;
+}
+.skills span{
+background:#111c2e;padding:10px 15px;border-radius:999px;
+}
+#contact{text-align:center}
